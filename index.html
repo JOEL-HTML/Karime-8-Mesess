@@ -1,0 +1,296 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#172b38">
+    <meta name="description" content="Un pequeño mundo creado con cariño para Karime.">
+
+    <title>Para Karime | Our Little World 🩵</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+
+    <div class="estrellas" id="estrellas"></div>
+
+    <header id="inicio">
+
+        <div class="logo-app">
+            <span class="logo-icono">✦</span>
+            <span>OUR LITTLE WORLD</span>
+        </div>
+
+        <p class="saludo">UN PEQUEÑO ESPACIO PARA TI</p>
+
+        <h1>Para ti, Karime <span>♡</span></h1>
+
+        <p class="subtitulo">
+            Hay personas que hacen especiales hasta los días más simples.
+        </p>
+
+        <div class="firma">
+            CON MUCHÍSIMO CARIÑO, TU JOEL.
+        </div>
+
+        <a href="#nuestro-tiempo" class="boton-principal">
+            Descubrir nuestro mundo <span>↓</span>
+        </a>
+
+        <div class="decoracion-header">♡</div>
+    </header>
+
+    <main>
+
+        <section class="tarjeta historia" id="nuestra-historia">
+
+            <div class="icono-seccion">✧</div>
+            <p class="etiqueta">EL INICIO DE ALGO BONITO</p>
+
+            <h2>Una fecha que siempre recordaré</h2>
+
+            <div class="fecha-destacada">
+                <span class="dia-fecha">29</span>
+                <div>
+                    <strong>ABRIL</strong>
+                    <small>2026</small>
+                </div>
+            </div>
+
+            <p>
+                Todo comenzó el 29 de abril de 2026.
+                Y desde aquel día, cada momento contigo
+                se convirtió en un recuerdo especial.
+            </p>
+
+        </section>
+
+        <section class="tarjeta contador" id="nuestro-tiempo">
+
+            <p class="etiqueta">CADA SEGUNDO ES ESPECIAL</p>
+            <h2>El tiempo que llevamos juntos</h2>
+
+            <p class="descripcion">
+                Nuestro pequeño contador de momentos.
+            </p>
+
+            <div class="reloj">
+                <div><span id="dias">0</span><small>Días</small></div>
+                <div><span id="horas">0</span><small>Horas</small></div>
+                <div><span id="minutos">0</span><small>Minutos</small></div>
+                <div><span id="segundos">0</span><small>Segundos</small></div>
+                <div><span id="milisegundos">000</span><small>Milisegundos</small></div>
+            </div>
+
+            <p class="nota">
+                Cada segundo cuenta cuando se trata de ti. ♡
+            </p>
+
+        </section>
+
+        <section class="tarjeta acceso-adviento">
+
+            <div class="icono-regalo">🎁</div>
+            <p class="etiqueta">29 DÍAS · 29 SORPRESAS</p>
+
+            <h2>Tengo algo especial para ti</h2>
+
+            <p>
+                Preparé pequeñas sorpresas y palabras
+                que quiero compartir contigo.
+            </p>
+
+            <a href="#calendarioAdviento" class="boton-calendario">
+                Descubrir mis sorpresas <span>→</span>
+            </a>
+
+        </section>
+
+        <section class="tarjeta calendario-seccion" id="calendarioAdviento">
+
+            <p class="etiqueta">TU PEQUEÑO REGALO DIARIO</p>
+            <h2>Nuestro calendario de Adviento</h2>
+
+            <p>
+                Cada casilla guarda unas palabras que preparé
+                especialmente para ti. Las sorpresas futuras
+                tendrán que esperar a su día.
+            </p>
+
+            <div class="leyenda-adviento">
+                <span>💙 Disponible</span>
+                <span>🔒 Próximamente</span>
+            </div>
+
+            <div id="calendario" class="calendario-adviento"></div>
+
+            <div id="sorpresaAdviento" class="sorpresa-adviento oculto">
+
+                <button class="cerrar" onclick="cerrarSorpresa()">×</button>
+
+                <p id="numeroSorpresa"></p>
+                <h2 id="tituloSorpresa"></h2>
+                <p id="mensajeSorpresa"></p>
+
+            </div>
+
+        </section>
+
+        <section class="tarjeta mensajes" id="mis-palabras">
+
+            <p class="etiqueta">ESCRITO DESDE EL CORAZÓN</p>
+            <h2>Unas palabras para ti 💌</h2>
+
+            <div class="separador">✧</div>
+
+            <p>
+                Karime, quizás no siempre encuentre las palabras perfectas
+                para expresar todo lo que siento, pero quiero que sepas
+                que desde aquel 29 de abril eres alguien muy especial para mí.
+            </p>
+
+            <p>
+                Me gusta compartir mis días contigo, reírme de tus ocurrencias,
+                escuchar tus historias y guardar cada pequeño momento que
+                vivimos juntos.
+            </p>
+
+            <p>
+                No necesito que todos los días sean perfectos. Me basta con
+                que sigamos construyendo nuestra historia, aprendiendo el uno
+                del otro y disfrutando cada momento.
+            </p>
+
+            <p>
+                Gracias por llegar a mi vida y permitirme ser parte de la tuya.
+                Quiero seguir creando recuerdos contigo.
+            </p>
+
+            <p class="firma-final">
+                Con muchísimo cariño, tu Joel. ♡
+            </p>
+
+        </section>
+
+        <section class="tarjeta carta" id="mi-carta">
+
+            <p class="etiqueta">UN MENSAJE SOLO PARA TI</p>
+            <h2>Tengo algo para ti...</h2>
+
+            <p>
+                Hay algo que quiero que puedas leer cuando quieras.
+            </p>
+
+            <button onclick="abrirCarta()" class="boton-principal">
+                Abrir mi cartita 💌
+            </button>
+
+            <div id="cartaSecreta" class="oculto">
+
+                <div class="separador">♡</div>
+
+                <p>
+                    Si pudiera volver al 29 de abril de 2026,
+                    volvería a elegir ese día, porque fue cuando
+                    comenzó una historia que hoy significa
+                    muchísimo para mí.
+                </p>
+
+                <p>
+                    Y si me preguntaran qué recuerdo quiero
+                    seguir creando, mi respuesta sería:
+                    contigo. ♡
+                </p>
+
+                <p class="firma-final">
+                    Siempre con cariño, Joel.
+                </p>
+
+            </div>
+
+        </section>
+
+        <section class="tarjeta sorpresa-final-seccion" id="sorpresa-final">
+
+            <p class="etiqueta">ANTES DE QUE TE VAYAS...</p>
+            <h2>Una última sorpresita</h2>
+
+            <p>
+                Todavía tengo algo más que decirte.
+            </p>
+
+            <button onclick="mostrarSorpresa()">
+                Descubrir sorpresa ✨
+            </button>
+
+            <div id="sorpresaFinal" class="oculto">
+
+                <div class="corazon-grande">♡</div>
+                <h2>¡Te quiero muchísimo, Karime!</h2>
+
+                <p>
+                    Que nuestra historia siga llenándose
+                    de momentos bonitos.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <div class="logo-app">
+            <span class="logo-icono">✦</span>
+            <span>OUR LITTLE WORLD</span>
+        </div>
+
+        <p>Un pequeño mundo hecho con mucho cariño.</p>
+        <p>29 de abril de 2026 · El comienzo de nuestra historia.</p>
+
+        <p class="firma-footer">
+            Con cariño, para alguien muy especial. 🩵
+        </p>
+
+    </footer>
+
+    <nav class="navegacion-app">
+
+        <a href="#inicio" class="nav-item">
+            <span>⌂</span>
+            <small>Inicio</small>
+        </a>
+
+        <a href="#nuestro-tiempo" class="nav-item">
+            <span>◷</span>
+            <small>Tiempo</small>
+        </a>
+
+        <a href="#calendarioAdviento" class="nav-item nav-centro">
+            <span>🎁</span>
+            <small>Regalos</small>
+        </a>
+
+        <a href="#mis-palabras" class="nav-item">
+            <span>♡</span>
+            <small>Mensajes</small>
+        </a>
+
+        <a href="#mi-carta" class="nav-item">
+            <span>✉</span>
+            <small>Mi carta</small>
+        </a>
+
+    </nav>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
